@@ -1,2 +1,2 @@
-Welcome to the Revamped-NES-Archery wiki!
-<p>    kdekode</p>
+    (define (practice-func a-world)
+        (- x ww))
